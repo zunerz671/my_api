@@ -7,4 +7,12 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  get "/all_products" => "products#index"
+
+  get "/info/location" => "info#location"
+
+  get "info/time" => "info#time"
+
+  get "info" => "info#general"
 end
