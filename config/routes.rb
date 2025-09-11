@@ -9,10 +9,14 @@ Rails.application.routes.draw do
   # root "posts#index"
 
   get "/all_products" => "products#index"
-
   get "/info/location" => "info#location"
-
   get "info/time" => "info#time"
-
   get "info" => "info#general"
+  get "phones" => "phones#make"
+  get "/area_code" => "phones#area_code"
+  get "/color" => "phones#color"
+  get "/books" => "books#index"
+  get "/books/:id" => "books#show"
+  get "/magazines" => "magazines#index"
+  get "magazines/:id" => "magazines#show"
 end
